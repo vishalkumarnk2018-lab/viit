@@ -1712,6 +1712,119 @@ img {
   color: var(--ink-muted);
 }
 
+/* ===== LEADERSHIP SECTION ===== */
+.leadership-section {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.leader-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  transition: var(--transition);
+}
+
+.leader-card:hover {
+  transform: translateY(-4px);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(39, 33, 133, 0.25);
+}
+
+.leader-header {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.leader-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.leader-avatar.indigo { background: linear-gradient(135deg, var(--indigo), #4338CA); }
+.leader-avatar.teal   { background: linear-gradient(135deg, var(--teal-dark), #0F766E); }
+
+.leader-role {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--indigo);
+  background: rgba(39, 33, 133, 0.08);
+  padding: 0.18rem 0.55rem;
+  border-radius: 4px;
+  margin-bottom: 0.25rem;
+}
+
+.leader-header h3 {
+  font-size: 1.25rem;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.leader-domain {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--teal-dark);
+  margin-top: 0.2rem;
+}
+
+.leader-bio {
+  font-size: 0.91rem;
+  color: var(--ink-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.leader-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.leader-tags span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.65rem;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ===== SAMPLE CERTIFICATE SECTION ===== */
 .certificate-section {
   background: linear-gradient(180deg, #F8FAFC 0%, #EEF2FF 100%);
